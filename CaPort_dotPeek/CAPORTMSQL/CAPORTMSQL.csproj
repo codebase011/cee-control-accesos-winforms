@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <!--Project was exported from assembly: C:\Program Files\GestionCd\CaPort\CAPORTMSQL.exe-->
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{7031F2BB-AD12-4C79-8AA6-8AFF89F1485A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AssemblyName>CAPORTMSQL</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <ApplicationVersion>1.0.0.0</ApplicationVersion>
+    <FileAlignment>512</FileAlignment>
+    <RootNamespace>CAPORTMSQL</RootNamespace>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="ClasesG">
+      <HintPath>lib\ClasesG.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="MySql.Data">
+      <HintPath>lib\MySql.Data.dll</HintPath>
+    </Reference>
+    <Reference Include="NuxIOAPI">
+      <HintPath>lib\NuxIOAPI.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClEmp.cs" />
+    <Compile Include="ClSocio.cs" />
+    <Compile Include="DataSet1.cs" />
+    <Compile Include="FrmCnx.cs" />
+    <Compile Include="FrmAbrir.cs" />
+    <Compile Include="FrmSeguimiento.cs" />
+    <Compile Include="FrmRegistro.cs" />
+    <Compile Include="FrmControl.cs" />
+    <Compile Include="FrmAjustes.cs" />
+    <Compile Include="FrmFicha.cs" />
+    <Compile Include="FrmPrincipal.cs" />
+    <Compile Include="Funciones.cs" />
+    <Compile Include="globales.cs" />
+    <Compile Include="LoginForm1.cs" />
+    <Compile Include="My\MyApplication.cs" />
+    <Compile Include="My\MyComputer.cs" />
+    <Compile Include="My\MyProject.cs" />
+    <Compile Include="My\MySettings.cs" />
+    <Compile Include="My\MySettingsProperty.cs" />
+    <Compile Include="My\Resources\Resources.cs" />
+    <Compile Include="My\Resources\Resource1.cs" />
+    <Compile Include="AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="FrmAbrir.resx" />
+    <EmbeddedResource Include="FrmAjustes.resx" />
+    <EmbeddedResource Include="FrmCnx.resx" />
+    <EmbeddedResource Include="FrmControl.resx" />
+    <EmbeddedResource Include="FrmFicha.resx" />
+    <EmbeddedResource Include="FrmPrincipal.resx" />
+    <EmbeddedResource Include="FrmRegistro.resx" />
+    <EmbeddedResource Include="FrmSeguimiento.resx" />
+    <EmbeddedResource Include="LoginForm1.resx" />
+    <EmbeddedResource Include="Report1.rdlc" />
+    <EmbeddedResource Include="Resource1.resx" />
+    <EmbeddedResource Include="Resources.resx" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

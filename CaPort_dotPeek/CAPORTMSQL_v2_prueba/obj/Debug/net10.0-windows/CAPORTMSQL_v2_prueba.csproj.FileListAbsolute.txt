@@ -1,0 +1,76 @@
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\appsettings.json
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.exe
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.deps.json
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.runtimeconfig.json
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.pdb
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\ClasesG.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\MySql.Data.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.csproj.AssemblyReference.cache
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.AssemblyInfoInputs.cache
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.AssemblyInfo.cs
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.csproj.CoreCompileInputs.cache
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMS.F5FB5D0E.Up2Date
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\refint\CAPORTMSQL_v2_prueba.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.pdb
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.genruntimeconfig.cache
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\ref\CAPORTMSQL_v2_prueba.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Google.Protobuf.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\ZstdSharp.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Porteros\Documents\Plantillas personalizadas de Office\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\appsettings.json
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.exe
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.deps.json
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.runtimeconfig.json
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.pdb
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\BouncyCastle.Cryptography.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Google.Protobuf.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\K4os.Compression.LZ4.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\K4os.Compression.LZ4.Streams.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\K4os.Hash.xxHash.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.Configuration.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.Configuration.Abstractions.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.Configuration.FileExtensions.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.Configuration.Json.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.FileProviders.Abstractions.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.FileProviders.Physical.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.FileSystemGlobbing.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\Microsoft.Extensions.Primitives.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\MySql.Data.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\ZstdSharp.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\runtimes\win-x64\native\comerr64.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\runtimes\win-x64\native\gssapi64.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\runtimes\win-x64\native\k5sprt64.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\runtimes\win-x64\native\krb5_64.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\runtimes\win-x64\native\krbcc64.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\bin\Debug\net10.0-windows\ClasesG.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.csproj.AssemblyReference.cache
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.AssemblyInfoInputs.cache
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.AssemblyInfo.cs
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.csproj.CoreCompileInputs.cache
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMS.F5FB5D0E.Up2Date
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\refint\CAPORTMSQL_v2_prueba.dll
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.pdb
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\CAPORTMSQL_v2_prueba.genruntimeconfig.cache
+C:\Users\Porteros\Documents\alejandro\CaPort_dotPeek\CAPORTMSQL_v2_prueba\obj\Debug\net10.0-windows\ref\CAPORTMSQL_v2_prueba.dll

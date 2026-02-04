@@ -1,0 +1,1052 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAPORTMSQL - Documentación del Sistema</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        nav {
+            background: #f8f9fa;
+            padding: 20px;
+            border-bottom: 2px solid #667eea;
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        nav a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: bold;
+            cursor: pointer;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: all 0.3s;
+        }
+        
+        nav a:hover {
+            background: #667eea;
+            color: white;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        section {
+            display: none;
+            animation: fadeIn 0.3s;
+        }
+        
+        section.active {
+            display: block;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        
+        h2 {
+            color: #667eea;
+            margin-bottom: 25px;
+            font-size: 2em;
+            border-bottom: 3px solid #667eea;
+            padding-bottom: 10px;
+        }
+        
+        h3 {
+            color: #764ba2;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .subsection {
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            border-radius: 5px;
+        }
+        
+        .diagram {
+            background: white;
+            border: 2px solid #667eea;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 5px;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            overflow-x: auto;
+            line-height: 1.4;
+        }
+        
+        .code-block {
+            background: #2d2d2d;
+            color: #f8f8f2;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 5px;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            line-height: 1.4;
+            border-left: 4px solid #667eea;
+        }
+        
+        .code-block .keyword {
+            color: #ff79c6;
+        }
+        
+        .code-block .type {
+            color: #8be9fd;
+        }
+        
+        .code-block .method {
+            color: #50fa7b;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+        }
+        
+        table th {
+            background: #667eea;
+            color: white;
+            padding: 12px;
+            text-align: left;
+            font-weight: bold;
+        }
+        
+        table td {
+            padding: 12px;
+            border-bottom: 1px solid #ddd;
+        }
+        
+        table tr:hover {
+            background: #f8f9fa;
+        }
+        
+        .feature-list {
+            list-style: none;
+        }
+        
+        .feature-list li {
+            padding: 10px 0;
+            padding-left: 30px;
+            position: relative;
+        }
+        
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #50fa7b;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        
+        .warning {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        .info {
+            background: #e7f3ff;
+            border-left: 4px solid #2196F3;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 5px;
+        }
+        
+        .card {
+            background: white;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 15px 0;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: all 0.3s;
+        }
+        
+        .card:hover {
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+            border-color: #667eea;
+        }
+        
+        .card h4 {
+            color: #667eea;
+            margin-bottom: 10px;
+        }
+        
+        .tech-stack {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        
+        .tech-item {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        
+        .tech-item strong {
+            display: block;
+            font-size: 1.1em;
+            margin-bottom: 8px;
+        }
+        
+        footer {
+            background: #f8f9fa;
+            text-align: center;
+            padding: 20px;
+            color: #666;
+            border-top: 2px solid #667eea;
+        }
+        
+        .flow-diagram {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 20px 0;
+            flex-wrap: wrap;
+        }
+        
+        .flow-step {
+            background: #667eea;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            text-align: center;
+            min-width: 150px;
+        }
+        
+        .flow-arrow {
+            font-size: 1.5em;
+            color: #667eea;
+        }
+        
+        .accent-text {
+            color: #764ba2;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏢 CAPORTMSQL</h1>
+            <p>Sistema Integrado de Control de Acceso - Documentación Completa</p>
+        </header>
+        
+        <nav>
+            <a onclick="showSection('inicio')">📋 Inicio</a>
+            <a onclick="showSection('hardware')">🔧 Hardware</a>
+            <a onclick="showSection('software')">💻 Software</a>
+            <a onclick="showSection('flujo')">🔄 Flujo de Acceso</a>
+            <a onclick="showSection('tecnologia')">⚙️ Tecnología</a>
+        </nav>
+        
+        <div class="content">
+            <!-- SECCIÓN INICIO -->
+            <section id="inicio" class="active">
+                <h2>📋 Resumen del Sistema</h2>
+                
+                <p style="font-size: 1.1em; margin-bottom: 20px;">
+                    <strong>CAPORTMSQL</strong> es una aplicación de escritorio desarrollada en <span class="accent-text">C# con Windows Forms</span> 
+                    que gestiona el control de accesos mediante <span class="accent-text">tarjetas RFID</span> en instalaciones deportivas o residenciales.
+                </p>
+                
+                <div class="subsection">
+                    <h3>🎯 Propósito Principal</h3>
+                    <ul class="feature-list">
+                        <li>Control automático de acceso mediante lectura de tarjetas RFID</li>
+                        <li>Gestión de socios y empleados con diferentes niveles de permisos</li>
+                        <li>Control de tornos, barreras y semáforos en múltiples puntos</li>
+                        <li>Registro en tiempo real de todas las entradas y salidas</li>
+                        <li>Interfaz gráfica para seguimiento de accesos</li>
+                        <li>Base de datos centralizada en MySQL</li>
+                    </ul>
+                </div>
+                
+                <div class="subsection">
+                    <h3>📊 Estadísticas del Proyecto</h3>
+                    <table>
+                        <tr>
+                            <th>Característica</th>
+                            <th>Valor</th>
+                        </tr>
+                        <tr>
+                            <td>Framework</td>
+                            <td>.NET Framework 4.6.1</td>
+                        </tr>
+                        <tr>
+                            <td>Lenguaje</td>
+                            <td>C# (con VB.NET runtime)</td>
+                        </tr>
+                        <tr>
+                            <td>Base de Datos</td>
+                            <td>MySQL (2 bases de datos)</td>
+                        </tr>
+                        <tr>
+                            <td>Interfaz</td>
+                            <td>Windows Forms (MDI)</td>
+                        </tr>
+                        <tr>
+                            <td>Puntos de Acceso</td>
+                            <td>3 (Entrada, Bicis, Salida)</td>
+                        </tr>
+                        <tr>
+                            <td>Versión</td>
+                            <td>1.0.0.0</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="info">
+                    <strong>ℹ️ Nota:</strong> Este proyecto fue descompilado desde la versión compilada 
+                    usando JetBrains dotPeek, por lo que el código fuente original ha sido recuperado.
+                </div>
+            </section>
+            
+            <!-- SECCIÓN HARDWARE -->
+            <section id="hardware">
+                <h2>🔧 Infraestructura Hardware</h2>
+                
+                <h3>Diagrama General del Sistema</h3>
+                <div class="diagram">
+┌─────────────────────┐<br/>
+│  PC Windows         │ ← Ejecuta CAPORTMSQL.exe<br/>
+│  (Portería)         │<br/>
+└────────┬────────────┘<br/>
+         │ Red TCP/IP (Ethernet)<br/>
+         │<br/>
+    ┌────┴────┬──────────┬──────────┐<br/>
+    │         │          │          │<br/>
+┌───▼────┐ ┌──▼─────┐ ┌──▼─────┐ ┌──▼─────┐<br/>
+│ Placa  │ │ Placa  │ │ Placa  │ │        │<br/>
+│ NuxIO  │ │ NuxIO  │ │ NuxIO  │ │ Otras  │<br/>
+│IP:.100 │ │IP:.101 │ │IP:.102 │ │placas  │<br/>
+└───┬────┘ └───┬────┘ └───┬────┘ └────────┘<br/>
+    │          │          │<br/>
+┌───▼────┐ ┌───▼────┐ ┌───▼────┐<br/>
+│ TORNO  │ │ TORNO  │ │ TORNO  │<br/>
+│ENTRADA │ │ BICIS  │ │ SALIDA │<br/>
+└───┬────┘ └───┬────┘ └───┬────┘<br/>
+    │          │          │<br/>
+┌───▼────┐ ┌───▼────┐ ┌───▼────┐<br/>
+│Lector  │ │Lector  │ │Lector  │<br/>
+│ RFID   │ │ RFID   │ │ RFID   │<br/>
+└────────┘ └────────┘ └────────┘
+                </div>
+                
+                <div class="subsection">
+                    <h3>1️⃣ Controladora NuxIO (La "Placa")</h3>
+                    <p><strong>Función:</strong> Actúa como intermediaria entre el PC y los dispositivos físicos (tornos, lectores RFID, semáforos)</p>
+                    
+                    <table>
+                        <tr>
+                            <th>Especificación</th>
+                            <th>Descripción</th>
+                        </tr>
+                        <tr>
+                            <td><strong>Tipo de Dispositivo</strong></td>
+                            <td>Controladora de E/S (Similar a un PLC)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Conexión</strong></td>
+                            <td>TCP/IP vía Ethernet</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Protocolo</strong></td>
+                            <td>Propietario NuxIO</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Entradas Digitales</strong></td>
+                            <td>Para sensores y lectores RFID</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Salidas por Relé</strong></td>
+                            <td>Para controlar motores y semáforos</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Alimentación</strong></td>
+                            <td>12V/24V DC (fuente externa)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cantidad</strong></td>
+                            <td>Mínimo 3 (una por punto de acceso)</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="subsection">
+                    <h3>2️⃣ Configuración por Punto de Acceso</h3>
+                    
+                    <div class="card">
+                        <h4>📍 ENTRADA PRINCIPAL</h4>
+                        <p><strong>Dirección IP:</strong> 192.168.1.100</p>
+                        <p><strong>Puerto:</strong> 502</p>
+                        <ul class="feature-list">
+                            <li><strong>Relé 1 (Verde):</strong> Semáforo VERDE / Motor torno (abrir)</li>
+                            <li><strong>Relé 2 (Rojo):</strong> Semáforo ROJO / Bloqueo</li>
+                            <li><strong>Entrada Digital 1:</strong> Lector RFID (lee chips)</li>
+                            <li><strong>Entrada Digital 2:</strong> Botón apertura manual</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <h4>🚲 ENTRADA BICIS</h4>
+                        <p><strong>Dirección IP:</strong> 192.168.1.101</p>
+                        <p><strong>Puerto:</strong> 502</p>
+                        <ul class="feature-list">
+                            <li><strong>Relé 3 (Verde):</strong> Control entrada bicis (VERDE)</li>
+                            <li><strong>Relé 4 (Rojo):</strong> Control entrada bicis (ROJO)</li>
+                            <li><strong>Entrada Digital:</strong> Lector RFID específico para bicis</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <h4>🚪 SALIDA</h4>
+                        <p><strong>Dirección IP:</strong> 192.168.1.102</p>
+                        <p><strong>Puerto:</strong> 502</p>
+                        <ul class="feature-list">
+                            <li><strong>Relé 5 (Verde):</strong> Control salida (VERDE)</li>
+                            <li><strong>Relé 6 (Rojo):</strong> Control salida (ROJO)</li>
+                            <li><strong>Entrada Digital:</strong> Lector RFID para empleados</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="subsection">
+                    <h3>3️⃣ Lectores RFID</h3>
+                    <ul class="feature-list">
+                        <li><strong>Tecnología:</strong> RFID 125kHz o 13.56MHz (Mifare)</li>
+                        <li><strong>Conexión:</strong> Cable directo a la placa NuxIO (Wiegand o RS485)</li>
+                        <li><strong>Función:</strong> Lee tarjetas y envía código del chip a la placa</li>
+                        <li><strong>Formato de lectura:</strong> 5 a 6 dígitos (depende de la tarjeta)</li>
+                        <li><strong>Frecuencia:</strong> Lectura continua mientras esté activo</li>
+                    </ul>
+                </div>
+                
+                <div class="subsection">
+                    <h3>4️⃣ Tornos/Barreras Motorizadas</h3>
+                    <ul class="feature-list">
+                        <li><strong>Tipo:</strong> Tornos giratorios (tripod) o barreras horizontales</li>
+                        <li><strong>Control:</strong> Relés activan/desactivan el motor</li>
+                        <li><strong>Relé VERDE ON:</strong> Motor abre/permite paso</li>
+                        <li><strong>Relé ROJO ON:</strong> Motor bloquea/alarma disuasoria</li>
+                        <li><strong>Tiempo de apertura:</strong> Configurable (típicamente 3-5 segundos)</li>
+                    </ul>
+                </div>
+                
+                <div class="subsection">
+                    <h3>5️⃣ Infraestructura de Red</h3>
+                    <div class="diagram">
+Internet ──→ Router ──→ Switch Ethernet (POE)<br/>
+                           │<br/>
+           ┌───────────────┼───────────────┐<br/>
+           │               │               │<br/>
+        PC Portería    Placa NuxIO 1   Placa NuxIO 2<br/>
+        (Windows)      (Entrada)        (Bicis/Salida)<br/>
+        192.168.1.50   192.168.1.100   192.168.1.101<br/>
+                           │               │<br/>
+                        Torno 1         Torno 2
+                    </div>
+                </div>
+                
+                <div class="subsection">
+                    <h3>6️⃣ Sistema de Alimentación</h3>
+                    <table>
+                        <tr>
+                            <th>Componente</th>
+                            <th>Voltaje</th>
+                            <th>Tipo</th>
+                        </tr>
+                        <tr>
+                            <td>Placas NuxIO</td>
+                            <td>12V/24V DC</td>
+                            <td>Fuente externa regulada</td>
+                        </tr>
+                        <tr>
+                            <td>Lectores RFID</td>
+                            <td>12V DC</td>
+                            <td>Desde la placa NuxIO</td>
+                        </tr>
+                        <tr>
+                            <td>Tornos/Barreras</td>
+                            <td>220V AC o 24V DC</td>
+                            <td>Según modelo (controlado por relés)</td>
+                        </tr>
+                        <tr>
+                            <td>Semáforos LED</td>
+                            <td>12V/24V DC</td>
+                            <td>Desde relés de la placa</td>
+                        </tr>
+                        <tr>
+                            <td>PC Windows</td>
+                            <td>220V AC</td>
+                            <td>Fuente ATX estándar</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+            
+            <!-- SECCIÓN SOFTWARE -->
+            <section id="software">
+                <h2>💻 Arquitectura del Software</h2>
+                
+                <div class="subsection">
+                    <h3>Estructura General del Proyecto</h3>
+                    <div class="diagram">
+CAPORTMSQL.exe (Aplicación WinForms MDI)<br/>
+│<br/>
+├── 📄 Formularios Principales<br/>
+│   ├── FrmPrincipal.cs (Ventana MDI principal)<br/>
+│   ├── FrmControl.cs (Control de acceso - core)<br/>
+│   ├── FrmSeguimiento.cs (Seguimiento en tiempo real)<br/>
+│   └── FrmAjustes.cs (Configuración del sistema)<br/>
+│<br/>
+├── 📋 Clases de Negocio<br/>
+│   ├── ClSocio.cs (Gestión de socios)<br/>
+│   ├── ClEmp.cs (Gestión de empleados)<br/>
+│   ├── ExtraerChip.cs (Procesa formato de chips)<br/>
+│   └── Funciones.cs (Utilidades generales)<br/>
+│<br/>
+├── 📊 Data Access<br/>
+│   ├── DataSet1.cs (DataSet tipado)<br/>
+│   ├── globales.cs (Variables globales)<br/>
+│   └── Conexiones MySQL<br/>
+│<br/>
+├── 🎨 Recursos<br/>
+│   ├── Resources.resx<br/>
+│   ├── Resource1.resx<br/>
+│   └── Iconos (verde, rojo, bicis, etc)<br/>
+│<br/>
+└── 🔌 Referencias Externas<br/>
+    ├── NuxIOAPI.dll (Control de hardware)<br/>
+    ├── MySql.Data.dll (Driver MySQL)<br/>
+    ├── ClasesG.dll (Librerías compartidas)<br/>
+    └── Microsoft.VisualBasic (Compatibilidad)
+                    </div>
+                </div>
+                
+                <div class="subsection">
+                    <h3>Bases de Datos MySQL</h3>
+                    <table>
+                        <tr>
+                            <th>Base de Datos</th>
+                            <th>Propósito</th>
+                            <th>Tablas Principales</th>
+                        </tr>
+                        <tr>
+                            <td><strong>bdd_cont</strong></td>
+                            <td>Base de datos de socios</td>
+                            <td>g_torn01 (Socios), g_movimiento (Registro)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>controlaccesos</strong></td>
+                            <td>Control de acceso y empleados</td>
+                            <td>empleados, eventos</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="subsection">
+                    <h3>🔑 Clases Principales</h3>
+                    
+                    <div class="card">
+                        <h4>📄 ClSocio.cs</h4>
+                        <p><strong>Responsabilidad:</strong> Gestión de socios y sus permisos de acceso</p>
+                        <p><strong>Propiedades principales:</strong></p>
+                        <ul class="feature-list">
+                            <li>nombreC, nombre, apellidos - Datos personales</li>
+                            <li>chip - Código RFID de la tarjeta</li>
+                            <li>encontrado - ¿Existe en base de datos?</li>
+                            <li>bloquear - ¿Está bloqueado?</li>
+                            <li>puertas - List de puertas permitidas</li>
+                            <li>msgvoz, msgtxt - Mensajes de respuesta</li>
+                        </ul>
+                        <p><strong>Método constructor:</strong> Consulta MySQL por chip de 5-6 dígitos</p>
+                    </div>
+                    
+                    <div class="card">
+                        <h4>📄 ClEmp.cs</h4>
+                        <p><strong>Responsabilidad:</strong> Gestión de empleados y control de horarios</p>
+                        <p><strong>Propiedades principales:</strong></p>
+                        <ul class="feature-list">
+                            <li>idemp - ID del empleado</li>
+                            <li>chip - Puede tener hasta 3 chips registrados (emp_chip, emp_chip1, emp_chip2)</li>
+                            <li>encontrado, bloquear - Estados</li>
+                            <li>msgtxt - Mensaje de respuesta</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <h4>📄 FrmControl.cs (Clase Principal)</h4>
+                        <p><strong>Responsabilidad:</strong> Motor central del sistema de control de acceso</p>
+                        <p><strong>Componentes clave:</strong></p>
+                        <ul class="feature-list">
+                            <li>NxIo_entrada, NxIo_bicis, NxIo_Salida - Conexiones TCP/IP a placas NuxIO</li>
+                            <li>BackgroundWorkers - Para controlar relés sin bloquear UI</li>
+                            <li>EventHandlers - Escucha eventos de lectores RFID</li>
+                            <li>ProcesarEntrada() - Lógica central de validación</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <h4>📄 globales.cs</h4>
+                        <p><strong>Responsabilidad:</strong> Variables y configuración globales del sistema</p>
+                        <p><strong>Variables importantes:</strong></p>
+                        <ul class="feature-list">
+                            <li>VarRegistro - Matriz con toda la configuración (IPs, puertos, relés, etc)</li>
+                            <li>socio - Objeto socio actual</li>
+                            <li>contador, contadorbicis - Contadores diarios</li>
+                            <li>PuntoAcceso - Punto actual (Entrada, Bicis, Salida)</li>
+                            <li>cadxr, cadxl - Connection strings MySQL</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="card">
+                        <h4>📄 Funciones.cs</h4>
+                        <p><strong>Responsabilidad:</strong> Utilidades y funciones compartidas</p>
+                        <p><strong>Métodos principales:</strong></p>
+                        <ul class="feature-list">
+                            <li>FormatCeros() - Formatea chips a 6 dígitos con ceros a la izquierda</li>
+                            <li>DatosValidos() - Valida horario de empleado</li>
+                            <li>RegistrarEmpleado() - Registra entrada/salida de empleado</li>
+                            <li>Desencriptar() - Desencripta contraseñas almacenadas</li>
+                            <li>InformeBloqueos() - Genera informe de bloqueos</li>
+                            <li>EnviarEmail() - Envía reportes por email</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="subsection">
+                    <h3>🔗 Configuración (VarRegistro)</h3>
+                    <p>La matriz <strong>VarRegistro</strong> almacena toda la configuración del sistema:</p>
+                    <table>
+                        <tr>
+                            <th>Índice</th>
+                            <th>Parámetro</th>
+                            <th>Ejemplo</th>
+                        </tr>
+                        <tr>
+                            <td>[0, 1]</td>
+                            <td>IP Entrada</td>
+                            <td>192.168.1.100</td>
+                        </tr>
+                        <tr>
+                            <td>[1, 1]</td>
+                            <td>Puerto Entrada</td>
+                            <td>502</td>
+                        </tr>
+                        <tr>
+                            <td>[2, 1]</td>
+                            <td>IP Bicis</td>
+                            <td>192.168.1.101</td>
+                        </tr>
+                        <tr>
+                            <td>[6, 1]</td>
+                            <td>Tiempo de apertura (ms)</td>
+                            <td>3000</td>
+                        </tr>
+                        <tr>
+                            <td>[7, 1]</td>
+                            <td>Relé Verde Entrada</td>
+                            <td>1</td>
+                        </tr>
+                        <tr>
+                            <td>[8, 1]</td>
+                            <td>Relé Rojo Entrada</td>
+                            <td>2</td>
+                        </tr>
+                        <tr>
+                            <td>[16, 1]</td>
+                            <td>Servidor MySQL (socios)</td>
+                            <td>192.168.1.10</td>
+                        </tr>
+                    </table>
+                </div>
+            </section>
+            
+            <!-- SECCIÓN FLUJO -->
+            <section id="flujo">
+                <h2>🔄 Flujo de Proceso de Acceso</h2>
+                
+                <div class="subsection">
+                    <h3>Secuencia Completa de Validación</h3>
+                    <div class="flow-diagram">
+                        <div class="flow-step">Tarjeta Leída</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-step">Evento ValueEnteredEvent</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-step">Extraer Chip</div>
+                    </div>
+                    <div class="flow-diagram">
+                        <div class="flow-step">ProcesarEntrada()</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-step">Consultar BD</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-step">ClSocio/ClEmp</div>
+                    </div>
+                    <div class="flow-diagram">
+                        <div class="flow-step">¿Encontrado?</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-step">¿Bloqueado?</div>
+                        <div class="flow-arrow">→</div>
+                        <div class="flow-step">Acción Relé</div>
+                    </div>
+                    <div class="flow-diagram">
+                        <div class="flow-step">VERDE = Abrir</div>
+                        <div class="flow-arrow">✓</div>
+                        <div class="flow-step">ROJO = Denegar</div>
+                        <div class="flow-arrow">✗</div>
+                    </div>
+                </div>
+                
+                <div class="subsection">
+                    <h3>Código del Flujo - Evento de Lectura RFID</h3>
+                    <div class="code-block">
+<span class="keyword">private void</span> NxIo_entrada_ValueEnteredEvent(
+    <span class="keyword">object</span> sender, ValueEnteredEventArgs e)
+{
+    <span class="keyword">if</span> (e.Type == 2)  <span class="comment">// Tipo 2 = Lectura de tarjeta</span>
+    {
+        ExtraerChip extraerChip = <span class="keyword">new</span> ExtraerChip();
+        extraerChip.entrada = e.Value;
+        extraerChip.<span class="method">extaer</span>();
+        
+        <span class="keyword">this</span>.<span class="method">ProcesarEntrada</span>(
+            Funciones.<span class="method">FormatCeros</span>(extraerChip.salida, 6)
+        );
+    }
+}
+                    </div>
+                </div>
+                
+                <div class="subsection">
+                    <h3>Lógica de Procesamiento</h3>
+                    <div class="code-block">
+<span class="keyword">public void</span> <span class="method">ProcesarEntrada</span>(<span class="type">string</span> evalue)
+{
+    globales.socio = <span class="keyword">new</span> ClSocio(evalue);
+    
+    <span class="keyword">if</span> (globales.socio.encontrado)
+    {
+        <span class="keyword">if</span> (!globales.socio.bloquear)
+        {
+            <span class="comment">// ✅ ACCESO PERMITIDO - ABRIR TORNO</span>
+            <span class="keyword">this</span>.VerdeEntrada.<span class="method">RunWorkerAsync</span>();
+        }
+        <span class="keyword">else</span>
+        {
+            <span class="comment">// ❌ ACCESO DENEGADO - BLOQUEAR</span>
+            <span class="keyword">this</span>.RojoEntrada.<span class="method">RunWorkerAsync</span>();
+        }
+    }
+}
+                    </div>
+                </div>
+                
+                <div class="subsection">
+                    <h3>✅ Función: Abrir Torno (Verde)</h3>
+                    <div class="code-block">
+<span class="keyword">private void</span> VerdeEntrada_DoWork(
+    <span class="keyword">object</span> sender, DoWorkEventArgs e)
+{
+    <span class="comment">// Conectar a placa de entrada</span>
+    <span class="keyword">this</span>.NxIo_entrada.DestinationAddress = <span class="keyword">this</span>.ipe;
+    
+    <span class="comment">// Activar relé VERDE (1) - Abre torno</span>
+    <span class="keyword">this</span>.NxIo_entrada.<span class="method">SetRelay</span>(<span class="keyword">this</span>.ReleVerde, <span class="keyword">true</span>);
+    
+    <span class="comment">// Esperar tiempo configurado (ej: 3 segundos)</span>
+    Thread.<span class="method">Sleep</span>(<span class="keyword">this</span>.tiempoes);  <span class="comment">// 3000 ms</span>
+    
+    <span class="comment">// Desactivar ambos relés</span>
+    <span class="keyword">this</span>.NxIo_entrada.<span class="method">SetRelay</span>(<span class="keyword">this</span>.ReleRojo, <span class="keyword">false</span>);
+    <span class="keyword">this</span>.NxIo_entrada.<span class="method">SetRelay</span>(<span class="keyword">this</span>.ReleVerde, <span class="keyword">false</span>);
+}
+                    </div>
+                </div>
+                
+                <div class="subsection">
+                    <h3>❌ Función: Bloquear Torno (Rojo)</h3>
+                    <div class="code-block">
+<span class="keyword">private void</span> RojoEntrada_DoWork(
+    <span class="keyword">object</span> sender, DoWorkEventArgs e)
+{
+    <span class="comment">// Activar relé ROJO (2) - Bloquea torno</span>
+    <span class="keyword">this</span>.NxIo_entrada.<span class="method">SetRelay</span>(<span class="keyword">this</span>.ReleRojo, <span class="keyword">true</span>);
+    
+    <span class="comment">// Esperar configurado</span>
+    Thread.<span class="method">Sleep</span>(<span class="keyword">this</span>.tiempoes);
+    
+    <span class="comment">// Desactivar relé ROJO</span>
+    <span class="keyword">this</span>.NxIo_entrada.<span class="method">SetRelay</span>(<span class="keyword">this</span>.ReleRojo, <span class="keyword">false</span>);
+    <span class="keyword">this</span>.NxIo_entrada.<span class="method">SetRelay</span>(<span class="keyword">this</span>.ReleVerde, <span class="keyword">false</span>);
+}
+                    </div>
+                </div>
+                
+                <div class="subsection">
+                    <h3>📝 Registro de Acceso</h3>
+                    <div class="code-block">
+<span class="keyword">private void</span> <span class="method">Registrar</span>(
+    <span class="type">string</span> sujeto,
+    <span class="type">string</span> identificador,
+    <span class="type">string</span> chip,
+    <span class="type">string</span> accion,
+    <span class="type">string</span> datos,
+    <span class="type">string</span> resultado)
+{
+    MySqlConnection connection = 
+        <span class="keyword">new</span> MySqlConnection(globales.cadxl);
+    
+    MySqlCommand cmd = <span class="keyword">new</span> MySqlCommand(
+        <span class="keyword">$"INSERT INTO controlaccesos.eventos "</span> +
+        <span class="keyword">$"(even_sujeto,even_chip,even_accion,even_datos) "</span> +
+        <span class="keyword">$"VALUES ('{sujeto}','{chip}','{accion}','{datos}')"</span>,
+        connection
+    );
+    
+    connection.<span class="method">Open</span>();
+    cmd.<span class="method">ExecuteNonQuery</span>();
+    connection.<span class="method">Close</span>();
+}
+                    </div>
+                </div>
+            </section>
+            
+            <!-- SECCIÓN TECNOLOGÍA -->
+            <section id="tecnologia">
+                <h2>⚙️ Stack Tecnológico</h2>
+                
+                <div class="tech-stack">
+                    <div class="tech-item">
+                        <strong>Lenguaje</strong>
+                        C# 4.x
+                    </div>
+                    <div class="tech-item">
+                        <strong>Framework</strong>
+                        .NET 4.6.1
+                    </div>
+                    <div class="tech-item">
+                        <strong>Interfaz</strong>
+                        Windows Forms
+                    </div>
+                    <div class="tech-item">
+                        <strong>Base de Datos</strong>
+                        MySQL 5.x+
+                    </div>
+                    <div class="tech-item">
+                        <strong>Hardware</strong>
+                        NuxIO (TCP/IP)
+                    </div>
+                    <div class="tech-item">
+                        <strong>RFID</strong>
+                        125kHz/13.56MHz
+                    </div>
+                </div>
+                
+                <div class="subsection">
+                    <h3>Dependencias Principales</h3>
+                    <table>
+                        <tr>
+                            <th>Librería</th>
+                            <th>Propósito</th>
+                            <th>Ubicación</th>
+                        </tr>
+                        <tr>
+                            <td>MySql.Data.dll</td>
+                            <td>Conector MySQL</td>
+                            <td>lib/MySql.Data.dll</td>
+                        </tr>
+                        <tr>
+                            <td>NuxIOAPI.dll</td>
+                            <td>Control de hardware (placas NuxIO)</td>
+                            <td>lib/NuxIOAPI.dll</td>
+                        </tr>
+                        <tr>
+                            <td>ClasesG.dll</td>
+                            <td>Clases compartidas generales</td>
+                            <td>lib/ClasesG.dll</td>
+                        </tr>
+                        <tr>
+                            <td>System.Data</td>
+                            <td>DataSet y acceso a datos</td>
+                            <td>.NET Framework</td>
+                        </tr>
+                        <tr>
+                            <td>System.Windows.Forms</td>
+                            <td>Interfaz gráfica</td>
+                            <td>.NET Framework</td>
+                        </tr>
+                        <tr>
+                            <td>Microsoft.VisualBasic</td>
+                            <td>Compatibilidad VB.NET</td>
+                            <td>.NET Framework</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="subsection">
+                    <h3>Arquitectura de Capas</h3>
+                    <div class="diagram">
+┌─────────────────────────────────────┐<br/>
+│     Capa de Presentación            │<br/>
+│  (FrmPrincipal, FrmControl, UI)     │<br/>
+└────────────────┬────────────────────┘<br/>
+                 │<br/>
+┌────────────────▼────────────────────┐<br/>
+│     Capa de Lógica de Negocio       │<br/>
+│  (ClSocio, ClEmp, Funciones)        │<br/>
+└────────────────┬────────────────────┘<br/>
+                 │<br/>
+┌────────────────▼────────────────────┐<br/>
+│     Capa de Acceso a Datos          │<br/>
+│  (MySQL, DataSet1, globales)        │<br/>
+└────────────────┬────────────────────┘<br/>
+                 │<br/>
+┌────────────────▼────────────────────┐<br/>
+│     Capa de Integración Hardware    │<br/>
+│  (NuxIOAPI - TCP/IP a placas)       │<br/>
+└─────────────────────────────────────┘
+                    </div>
+                </div>
+                
+                <div class="subsection">
+                    <h3>Patrones de Diseño Utilizados</h3>
+                    <ul class="feature-list">
+                        <li><strong>Singleton Pattern:</strong> globales (variables globales accesibles)</li>
+                        <li><strong>Observer Pattern:</strong> Eventos ValueEnteredEvent del hardware</li>
+                        <li><strong>Worker Pattern:</strong> BackgroundWorker para no bloquear UI</li>
+                        <li><strong>MDI (Multiple Document Interface):</strong> FrmPrincipal como contenedor</li>
+                        <li><strong>DataSet Pattern:</strong> DataSet tipado para acceso a datos</li>
+                    </ul>
+                </div>
+                
+                <div class="subsection">
+                    <h3>Flujo de Datos - Conexiones MySQL</h3>
+                    <table>
+                        <tr>
+                            <th>Operación</th>
+                            <th>Base de Datos</th>
+                            <th>Tabla</th>
+                            <th>Propósito</th>
+                        </tr>
+                        <tr>
+                            <td>Validar Socio</td>
+                            <td>bdd_cont</td>
+                            <td>g_torn01</td>
+                            <td>Buscar chip del socio</td>
+                        </tr>
+                        <tr>
+                            <td>Validar Empleado</td>
+                            <td>controlaccesos</td>
+                            <td>empleados</td>
+                            <td>Buscar chips del empleado</td>
+                        </tr>
+                        <tr>
+                            <td>Registrar Acceso</td>
+                            <td>controlaccesos</td>
+                            <td>eventos</td>
+                            <td>Guardar entrada/salida</td>
+                        </tr>
+                        <tr>
+                            <td>Control Horario</td>
+                            <td>controlaccesos</td>
+                            <td>empleados</td>
+                            <td>Verificar rango horario</td>
+                        </tr>
+                    </table>
+                </div>
+                
+                <div class="info">
+                    <strong>ℹ️ Thread Safety:</strong> La aplicación utiliza Control.CheckForIllegalCrossThreadCalls 
+                    y BackgroundWorker para manejar operaciones asincrónicas seguras desde threads externos.
+                </div>
+                
+                <div class="warning">
+                    <strong>⚠️ Nota de Seguridad:</strong> El código contiene consultas SQL concatenadas directamente (vulnerable a SQL Injection). 
+                    En producción, debería usarse Prepared Statements o Entity Framework.
+                </div>
+            </section>
+        </div>
+        
+        <footer>
+            <p>📚 Documentación CAPORTMSQL - Sistema de Control de Acceso</p>
+            <p>Generada: Enero 2026 | Versión: 1.0.0.0</p>
+        </footer>
+    </div>
+    
+    <script>
+        function showSection(sectionId) {
+            // Ocultar todas las secciones
+            const sections = document.querySelectorAll('section');
+            sections.forEach(section => section.classList.remove('active'));
+            
+            // Mostrar la sección seleccionada
+            const selectedSection = document.getElementById(sectionId);
+            if (selectedSection) {
+                selectedSection.classList.add('active');
+                selectedSection.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+    </script>
+</body>
+</html>
